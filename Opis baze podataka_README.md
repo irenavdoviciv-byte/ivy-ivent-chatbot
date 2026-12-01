@@ -59,4 +59,4 @@ Završna bilježnica iz lista `Q&A` učitava pitanja, očekivane odgovore, skupi
 
 Primjer je skupina `A13`. Pitanja `Q157` „Will I be charged just for having an initial conversation?” i `Q160` „Is there a fee for the first call?” različitim riječima pitaju plaća li se uvodni razgovor. U tablici imaju isti očekivani odgovor i izvore.
 
-BGE i LangChain dohvaćaju relevantne zapise, a Qwen3 na temelju njih sastavlja odgovor. Završna bilježnica indeksira svih 190 pitanja. Stupac `Suggested split` ostaje dokumentacija ranije provjere, a spremljeni primjeri prikazuju kvalitativno ponašanje prototipa. [Colab bilježnica](../IVy_RAG_Qwen3_FAQ_Gradio_Colab.ipynb) · [Primjeri rezultata](../results/primjeri_rezultata.md)
+BGE i LangChain dohvaćaju relevantne zapise, a Qwen3 na temelju njih sastavlja odgovor. Završna bilježnica indeksira svih 190 pitanja. Stupac `Suggested split` ostaje dokumentacija ranije provjere, a spremljeni primjeri prikazuju kvalitativno ponašanje prototipa. [Colab bilježnica](../IVy_RAG_Qwen3_FAQ_Gradio_Colab.ipynb) · [Primjeri rezultata](primjeri_rezultata.md)
