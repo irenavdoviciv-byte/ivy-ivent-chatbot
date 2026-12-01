@@ -10,13 +10,13 @@ IVy je prototip chatbota koji posjetiteljima web-stranice IVenta odgovara na pit
 | --- | --- |
 | [IVy_RAG_Qwen3_FAQ_Gradio_Colab.ipynb](IVy_RAG_Qwen3_FAQ_Gradio_Colab.ipynb) | Colab bilježnica s RAG kodom, spremljenim izlazima i Gradio sučeljem |
 | [requirements.txt](requirements.txt) | Python biblioteke i rasponi verzija iz bilježnice |
-| [IVent_chatbot_190_QA (2).xlsx](data/IVent_chatbot_190_QA%20%282%29.xlsx) | Izvorna engleska FAQ baza iz mape `data/` |
-|Opis baze podataka_README.md | Nastanak baze, izvori, opis stupaca i način korištenja |
-| [primjeri_rezultata.md](results/primjeri_rezultata.md) | Šest spremljenih izlaza za pregled bez pokretanja koda |
+| [IVent_chatbot_190_QA (2).xlsx](IVent_chatbot_190_QA%20%282%29.xlsx) | Engleska FAQ baza sa 190 pitanja i odgovora |
+| [Opis baze podataka](Opis%20baze%20podataka_README.md) | Nastanak baze, izvori, opis stupaca i način korištenja |
+| [Primjeri rezultata](primjeri_rezultata.md) | Šest spremljenih izlaza za pregled bez pokretanja koda |
 
 ## Podaci i priprema
 
-FAQ baza izrađena je iz engleskog sadržaja IVentova weba, zabilježenog 8. studenoga 2026. Obuhvaća naslovnicu, poslovne podatke i obavijest o privatnosti. Dva početna skupa od po 100 pitanja izrađena su uz ChatGPT i Claude. Claude ih je spojio i uklonio 10 duplikata. [Opis nastanka i strukture baze](data/README.md)
+FAQ baza izrađena je iz engleskog sadržaja IVentova weba, zabilježenog 8. studenoga 2026. Obuhvaća naslovnicu, poslovne podatke i obavijest o privatnosti. Dva početna skupa od po 100 pitanja izrađena su uz ChatGPT i Claude. Claude ih je spojio i uklonio 10 duplikata. [Opis nastanka i strukture baze](Opis%20baze%20podataka_README.md)
 
 U listu `Q&A` nalazi se 190 pitanja s očekivanim odgovorima, kategorijama namjere, URL-ovima izvora i oznakama skupina parafraza. Bilježnica provjerava popunjenost podataka i ujednačenost odgovora i izvora unutar svake skupine. Od svih 190 pitanja izrađuje 120 zapisa za dohvat. Svaki zapis uključuje pitanje ili njegove parafraze i zajednički odgovor. U zadanom pokretanju koristi se Excel, uz postavku `USE_WORD = False`.
 
@@ -42,6 +42,6 @@ Gradio prikazuje IVy kao web-chat u pregledniku. Funkcija `chat_with_ivy` proslj
 
 ## Rezultati i ograničenja
 
-Spremljeni izlazi prikazuju spajanje informacija o besplatnom razgovoru i dogovoru cijene, odgovor o načinu suradnje, poruku o neobjavljenoj satnici, upit izvan područja IVenta, poruku o nedostupnom podatku o tjednom angažmanu i poziv na uvodni razgovor za konkretan projekt. [Primjeri rezultata](results/primjeri_rezultata.md)
+Spremljeni izlazi prikazuju spajanje informacija o besplatnom razgovoru i dogovoru cijene, odgovor o načinu suradnje, poruku o neobjavljenoj satnici, upit izvan područja IVenta, poruku o nedostupnom podatku o tjednom angažmanu i poziv na uvodni razgovor za konkretan projekt. [Primjeri rezultata](primjeri_rezultata.md)
 
 Primjeri daju kvalitativan uvid u rad prototipa. Tablična provjera izravno poziva generator, a pravila za jezik i namjeru primjenjuju se kroz funkciju `answer_ivy`. Valjana oznaka citata sama ne potvrđuje da izvor podupire svaku tvrdnju. Kratki upiti prolaze bez provjere jezika, a dulji se mogu pogrešno klasificirati.
