@@ -66,3 +66,11 @@ U zadnjoj ćeliji Colaba pokreni Gradio, zatim u web-chatu isprobaj tri upita.
 3. `Kako izgleda suradnja s IVentom?` provjerava poruku koja traži pitanje na engleskom.
 
 Gornji primjeri izlaza preuzeti su iz ćelija bilježnice. U sučelju se iz odgovora uklanjaju numerirane oznake izvora.
+
+Demonstracija
+Video 1: ## Snimke demonstracije
+
+- [IVy – snimka 1](https://app.airtimetools.com/recorder/s/z_CMTp6c7ODScv661WERiG)
+
+Video 2: 
+- [IVy – snimka 2](https://app.airtimetools.com/recorder/s/z_FsV61MkiO4kNLWH2huXs)
