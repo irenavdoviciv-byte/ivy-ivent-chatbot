@@ -11,7 +11,7 @@ IVy je prototip chatbota koji posjetiteljima web-stranice IVenta odgovara na pit
 | [IVy_RAG_Qwen3_FAQ_Gradio_Colab.ipynb](IVy_RAG_Qwen3_FAQ_Gradio_Colab.ipynb) | Colab bilježnica s RAG kodom, spremljenim izlazima i Gradio sučeljem |
 | [requirements.txt](requirements.txt) | Python biblioteke i rasponi verzija iz bilježnice |
 | [IVent_chatbot_190_QA (2).xlsx](data/IVent_chatbot_190_QA%20%282%29.xlsx) | Izvorna engleska FAQ baza iz mape `data/` |
-| [data/Opis baze podataka_README.md](Opis baze podataka_README.md) | Nastanak baze, izvori, opis stupaca i način korištenja |
+| [Opis baze podataka](data/Opis%20baze%20podataka_README.md) | Nastanak baze, izvori, opis stupaca i način korištenja |
 | [primjeri_rezultata.md](results/primjeri_rezultata.md) | Šest spremljenih izlaza za pregled bez pokretanja koda |
 
 ## Podaci i priprema
